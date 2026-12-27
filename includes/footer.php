@@ -79,10 +79,7 @@
                         <a href="tel:+917201807642">+91 72018 07642</a>
                     </li>
 
-                    <li>
-                        <i class="fas fa-phone"></i>
-                        <a href="tel:+917043958364">+91 70439 58364</a>
-                    </li>
+                 
 
                     <li>
                         <i class="fas fa-envelope"></i>
